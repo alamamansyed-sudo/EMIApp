@@ -5,6 +5,10 @@ def home():
     return "EMI app";
 @app.route('/register')
 def register():
-    return "get loan inputs"
+    return "get loan in"
+@app.route('/validate')
+def validate():
+    return "get loan inputs validate"
+
 if __name__==__main__;
    app.run(debug=True)

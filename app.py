@@ -8,7 +8,7 @@ def register():
     return "get loan in"
 @app.route('/validate')
 def validate():
-    return "get loan inputs validate"
+    return "get loan inputs validate form"
 
 if __name__==__main__;
    app.run(debug=True)

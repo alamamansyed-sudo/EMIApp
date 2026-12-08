@@ -10,6 +10,7 @@ def register():
 def validate():
     return "get loan inputs validate form"
 
+<<<<<<< HEAD
 @app.route('/borrower')
 def borrower():
     return "borrower details"
@@ -25,5 +26,7 @@ def default():
 @app.route('/profile/borrower')
 def profile_b():
     return "profile borrower"
+=======
+>>>>>>> parent of 1b6c041 (update repayment)
 if __name__==__main__;
    app.run(debug=True)

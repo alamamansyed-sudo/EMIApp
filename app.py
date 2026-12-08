@@ -16,5 +16,8 @@ def borrower():
 @app.route('/repayment')
 def repayment():
     return "repayment details"
+    @app.route('/plan')
+def emiplan():
+    return "emiplan" details"
 if __name__==__main__;
    app.run(debug=True)
